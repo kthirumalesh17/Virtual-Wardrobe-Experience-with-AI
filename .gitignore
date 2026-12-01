@@ -1,0 +1,18 @@
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+*.pth
+*.pkl
+*.pt
+*.ckpt
+detectron2/
+Graphonomy-master/
+HR-VITON-main/
+posenet_models/
+*-Copy*
+* - Copy*
+uploaded_*.jpg
+resized_*.jpg
+resized_*.png
+seg_img.png

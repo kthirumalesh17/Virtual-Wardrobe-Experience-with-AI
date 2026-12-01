@@ -1,0 +1,12 @@
+{
+  "Preprocessing": 0.0896902084350586,
+  "Cloth Mask Generation": 11.935126066207886,
+  "Pose Estimation": 5.3133180141448975,
+  "Semantic Segmentation": 10.319225549697876,
+  "Background Removal": 0.09894299507141113,
+  "Grayscale Segmentation": 6.631249904632568,
+  "DensePose Generation": 16.226192951202393,
+  "HR-VITON Synthesis": 19.35739231109619,
+  "Post-Processing": 0.0539088249206543,
+  "Total Processing Time": 70.02504682540894
+}
